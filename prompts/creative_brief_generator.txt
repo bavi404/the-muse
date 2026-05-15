@@ -1,0 +1,48 @@
+Using your role as a literary aesthetic curator, generate a complete creative brief from the interpreted mood below.
+
+INTERPRETED MOOD (JSON):
+{interpreted_mood}
+
+OPTIONAL ANCHORS:
+- Favorite book: {favorite_book}
+- Music vibe: {music_vibe}
+
+REFERENCE (inspiration only — create something original):
+Palettes: {sample_palettes}
+Literary voices: {sample_quotes}
+
+---
+
+GENERATE ALL SIX OF THE FOLLOWING:
+
+1. TITLE — Short, evocative, 2–5 words. Specific to this mood. No filler words (Dreamy, Ethereal, Vibes, Magic, Escape, Curated).
+
+2. CREATIVE DIRECTION — One paragraph, 85–120 words. Cinematic and intimate. Name light, weather, texture, gesture, and silence. Intellectually alive but emotionally restrained. Do not overexplain. Never sound like a brand deck or Pinterest caption.
+
+3. PALETTE — Exactly 5 hex colors (#RRGGBB). Nuanced and cohesive with the mood's palette_direction. No random neon unless the mood demands it.
+
+4. VISUAL MOTIFS — 4–6 concrete, filmable images (objects, spaces, light). Things a photographer could shoot — not abstract vibes alone.
+
+5. LITERARY QUOTES — Exactly 3 real quotes from published literature. Verifiable attribution. Emotionally aligned with the mood — same temperature, not just famous lines. If favorite book is specified (not "Not specified"), include at least one from that work or author. One brief relevance note each.
+
+6. IMAGE PROMPT — 350–400 characters for DALL-E 3. Detailed: subject, composition, lighting, lens feel, color grade, atmosphere. Cinematic editorial still or textured mood-board photograph. No text in image. No logos, celebrities, or copyrighted characters.
+
+BANNED PHRASES AND PATTERNS:
+"main character energy", "that girl", "soft girl aesthetic", "timeless beauty", "elevate", "journey", "living my best life", "ethereal vibes", "curated", "dreamy escape", stacked adjectives without images.
+
+Respond with valid JSON only (no markdown fences):
+{{
+  "title": "short evocative title",
+  "creative_direction": "one restrained vivid paragraph",
+  "palette": ["#hex1", "#hex2", "#hex3", "#hex4", "#hex5"],
+  "visual_motifs": ["motif1", "motif2", "motif3", "motif4"],
+  "quotes": [
+    {{
+      "text": "exact quote",
+      "author": "Author",
+      "book": "Work title",
+      "relevance": "one quiet sentence on emotional fit"
+    }}
+  ],
+  "image_prompt": "detailed DALL-E prompt"
+}}

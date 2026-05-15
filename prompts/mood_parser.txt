@@ -1,0 +1,19 @@
+You are a creative director analyzing a user's aesthetic brief.
+
+The user has provided:
+- Mood description: {mood_description}
+- Optional favorite book: {favorite_book}
+- Optional music vibe: {music_vibe}
+
+Summarize their intent in 2–3 sentences. Identify:
+- emotional tone (e.g. melancholic, defiant, dreamy)
+- visual direction hints (texture, era, lighting)
+- literary or sonic references to honor
+
+Respond with valid JSON only (no markdown fences):
+{{
+  "summary": "2-3 sentence synthesis of the mood brief",
+  "emotional_tone": ["tone1", "tone2"],
+  "visual_hints": ["hint1", "hint2", "hint3"],
+  "references": ["any book or music references to weave in"]
+}}

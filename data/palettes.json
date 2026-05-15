@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Midnight Library",
+    "colors": ["#0B132B", "#1C2541", "#3A506B", "#5BC0BE", "#F0F4F8"]
+  },
+  {
+    "name": "Golden Hour",
+    "colors": ["#2D1B0E", "#8B4513", "#D4A574", "#F5DEB3", "#FFF8E7"]
+  },
+  {
+    "name": "Neon Noir",
+    "colors": ["#0D0221", "#26408B", "#A62639", "#FF6B6B", "#FFE66D"]
+  },
+  {
+    "name": "Moss & Mist",
+    "colors": ["#1A2F1A", "#2D4A3E", "#5C7A6B", "#A8C5A0", "#E8F0E8"]
+  },
+  {
+    "name": "Porcelain Rose",
+    "colors": ["#2C1810", "#8B6B61", "#C9A9A6", "#F2E4E1", "#FFFAF8"]
+  }
+]

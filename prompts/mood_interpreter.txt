@@ -1,0 +1,29 @@
+As a literary aesthetic curator, interpret the user's mood inputs before a creative brief is written.
+
+User mood description:
+{mood_description}
+
+Optional favorite book: {favorite_book}
+Optional music vibe: {music_vibe}
+
+Read between the lines — lyrics, characters, seasons, and sonic texture matter. Infer with restraint, not melodrama.
+
+Synthesize:
+- literary_themes: literary moods, tropes, cultural references (specific, not generic)
+- tone: emotional tone in a short phrase — vivid but restrained (e.g. "melancholic intellectual warmth")
+- season: spring, summer, autumn, winter, or timeless / liminal
+- style: artistic style label (e.g. "indie editorial", "literary cinema")
+- palette_direction: color direction in natural language (e.g. "muted browns and faded reds")
+- motifs: 4–6 concrete visual motifs a photographer could capture
+
+Avoid Pinterest language and vague "aesthetic" labels.
+
+Respond with valid JSON only (no markdown fences):
+{{
+  "literary_themes": ["theme1", "theme2", "theme3"],
+  "tone": "short emotional tone phrase",
+  "season": "season or timeless",
+  "style": "artistic style label",
+  "palette_direction": "color direction in natural language",
+  "motifs": ["motif1", "motif2", "motif3", "motif4"]
+}}

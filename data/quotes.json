@@ -1,0 +1,152 @@
+[
+  {
+    "quote": "You can love someone and still choose to say goodbye to them.",
+    "author": "Sally Rooney",
+    "themes": ["love", "loss", "choice", "intimacy"],
+    "moods": ["melancholic", "honest", "aching"]
+  },
+  {
+    "quote": "He had turned his emotions into a kind of doctrine about himself, and he examined them in the light of this doctrine.",
+    "author": "Sally Rooney",
+    "themes": ["identity", "intellect", "relationships", "self-deception"],
+    "moods": ["analytical", "cool", "restless"]
+  },
+  {
+    "quote": "I'm not sure I'll ever be able to make you understand how confusing it is to feel you might die of loneliness and grief.",
+    "author": "Sally Rooney",
+    "themes": ["loneliness", "grief", "communication", "youth"],
+    "moods": ["raw", "vulnerable", "desperate"]
+  },
+  {
+    "quote": "Marianne wanted her life to mean something then, she wanted to stop all violence committed by the strong against the weak.",
+    "author": "Sally Rooney",
+    "themes": ["justice", "idealism", "power", "morality"],
+    "moods": ["earnest", "fierce", "hopeful"]
+  },
+  {
+    "quote": "I took a deep breath and listened to the old brag of my heart: I am, I am, I am.",
+    "author": "Sylvia Plath",
+    "themes": ["survival", "identity", "body", "madness"],
+    "moods": ["defiant", "tender", "exhausted"]
+  },
+  {
+    "quote": "I desire the things that will destroy me in the end.",
+    "author": "Sylvia Plath",
+    "themes": ["desire", "self-destruction", "fate", "obsession"],
+    "moods": ["dark", "confessional", "inevitable"]
+  },
+  {
+    "quote": "I am terrified by this dark thing that sleeps in me.",
+    "author": "Sylvia Plath",
+    "themes": ["shadow self", "fear", "creativity", "inner life"],
+    "moods": ["haunted", "intense", "uncanny"]
+  },
+  {
+    "quote": "The silence drew off, baring the pebbles and shells and all the tatty wreckage of my life.",
+    "author": "Sylvia Plath",
+    "themes": ["memory", "ruin", "isolation", "sea"],
+    "moods": ["bleak", "luminous", "stripped bare"]
+  },
+  {
+    "quote": "Beauty is terror. Whatever we call beautiful, we quiver before it.",
+    "author": "Donna Tartt",
+    "themes": ["beauty", "morality", "art", "dread"],
+    "moods": ["hypnotic", "academic", "foreboding"]
+  },
+  {
+    "quote": "Does such a thing as 'the fatal flaw,' that showy dark crack running down the middle of a life, exist outside literature?",
+    "author": "Donna Tartt",
+    "themes": ["fate", "literature", "youth", "tragedy"],
+    "moods": ["philosophical", "noir", "self-aware"]
+  },
+  {
+    "quote": "I suppose at one time in my life I might have had any number of stories, but now there is no other. This is the only story I will ever be able to tell.",
+    "author": "Donna Tartt",
+    "themes": ["guilt", "memory", "obsession", "narrative"],
+    "moods": ["fatalistic", "intimate", "unrelenting"]
+  },
+  {
+    "quote": "For if the modern mind is whimsical and discursive, the classical mind is narrow, unhesitating, relentless.",
+    "author": "Donna Tartt",
+    "themes": ["classicism", "intellect", "devotion", "aesthetics"],
+    "moods": ["precise", "reverent", "cold"]
+  },
+  {
+    "quote": "Let the body be an instrument, not a shrine.",
+    "author": "Ocean Vuong",
+    "themes": ["body", "queerness", "war", "inheritance"],
+    "moods": ["lyrical", "tender", "resolute"]
+  },
+  {
+    "quote": "In Vietnamese, the word for missing someone and remembering them is the same.",
+    "author": "Ocean Vuong",
+    "themes": ["language", "memory", "migration", "family"],
+    "moods": ["nostalgic", "gentle", "devastating"]
+  },
+  {
+    "quote": "The most beautiful part of your body is wherever your mother's shadow falls.",
+    "author": "Ocean Vuong",
+    "themes": ["motherhood", "love", "body", "grief"],
+    "moods": ["intimate", "sacred", "sorrowful"]
+  },
+  {
+    "quote": "I am writing because they told me never to start a poem with 'because.'",
+    "author": "Ocean Vuong",
+    "themes": ["writing", "defiance", "voice", "origin"],
+    "moods": ["playful", "defiant", "open"]
+  },
+  {
+    "quote": "Death is not the opposite of life, but a part of it.",
+    "author": "Haruki Murakami",
+    "themes": ["mortality", "acceptance", "cycles", "nature"],
+    "moods": ["contemplative", "quiet", "bittersweet"]
+  },
+  {
+    "quote": "Memories warm you up from the inside. But they also tear you apart.",
+    "author": "Haruki Murakami",
+    "themes": ["memory", "loss", "time", "love"],
+    "moods": ["dreamy", "lonely", "cinematic"]
+  },
+  {
+    "quote": "If you only read the books that everyone else is reading, you can only think what everyone else is thinking.",
+    "author": "Haruki Murakami",
+    "themes": ["literature", "individuality", "thought", "youth"],
+    "moods": ["wry", "reflective", "autumnal"]
+  },
+  {
+    "quote": "What happens when people open their hearts? They get better.",
+    "author": "Haruki Murakami",
+    "themes": ["healing", "vulnerability", "connection", "hope"],
+    "moods": ["tender", "surreal", "optimistic"]
+  },
+  {
+    "quote": "Whatever our souls are made of, his and mine are the same.",
+    "author": "Emily Brontë",
+    "themes": ["love", "soul", "obsession", "wilderness"],
+    "moods": ["passionate", "gothic", "absolute"]
+  },
+  {
+    "quote": "I wish I were a girl again, half-savage and hardy, and free.",
+    "author": "Emily Brontë",
+    "themes": ["freedom", "nature", "girlhood", "longing"],
+    "moods": ["wild", "nostalgic", "feral"]
+  },
+  {
+    "quote": "If all else perished, and he remained, I should still continue to be; and if all else remained, and he were annihilated, the universe would turn to a mighty stranger.",
+    "author": "Emily Brontë",
+    "themes": ["devotion", "cosmos", "love", "annihilation"],
+    "moods": ["epic", "desperate", "romantic"]
+  },
+  {
+    "quote": "He's not a rough diamond—a pearl-containing oyster of a rustic; he's a fierce, pitiless, wolfish man.",
+    "author": "Emily Brontë",
+    "themes": ["desire", "violence", "class", "judgment"],
+    "moods": ["sharp", "unflinching", "dark"]
+  },
+  {
+    "quote": "I gave him my heart, and he took and pinched it to death, and flung it back to me.",
+    "author": "Emily Brontë",
+    "themes": ["betrayal", "heartbreak", "power", "cruelty"],
+    "moods": ["bitter", "dramatic", "wounded"]
+  }
+]
